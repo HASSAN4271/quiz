@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="quiz.css" />
+    <title>The Brain Tester</title>
+  </head>
+  <body>
+    <h1>The Brain Tester</h1>
+    <aside>
+      <button class="startBtn">Start General Quiz</button>
+      <button class="historyBtn">Start History Quiz</button>
+      <button class="scienceBtn">Start Science Quiz</button>
+      <button class="sportsBtn">Start Sports Quiz</button>
+      <button class="geographyBtn">Start Geography Quiz</button>
+      <button class="englishBtn">Start English Quiz</button>
+    </aside>
+
+    <!-- Quiz container -->
+
+    <div class="progress"></div>
+    <div class="premsg">
+      <h2>🎉 Welcome to The Brain Tester 🎉</h2>
+      <p>
+        Test your knowledge across Science, Sports, Geography, English, History
+        & General Knowledge. Choose a category and challenge your brain!
+      </p>
+    </div>
+    <div class="quiz-con-box hide">
+      <div class="question"></div>
+      <div class="options">
+        <div class="upper">
+          <div class="first">Option 1</div>
+          <div class="second">Option 2</div>
+        </div>
+        <div class="lower">
+          <div class="third">Option 3</div>
+          <div class="fourth">Option 4</div>
+        </div>
+      </div>
+      <button id="nextBtn" class="hide">Next</button>
+    </div>
+
+    <!-- Results screen -->
+    <div class="result-screen hide">
+      <div class="scr">
+        <div class="final-score"></div>
+        <button id="menuBtn">Back to Menu</button>
+      </div>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
